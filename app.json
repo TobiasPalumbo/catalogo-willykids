@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "WillyKids",
+    "slug": "catalogo-willykids",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-image",
+      "expo-font"
+    ],
+    "scheme": "willykids",
+    "platforms": [
+      "web"
+    ]
+  }
+}

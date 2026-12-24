@@ -1,0 +1,5 @@
+project_id = "willykids"
+
+[functions.catalogo]
+# La función valida el usuario por su cuenta (auth.getUser + usuario activo).
+verify_jwt = false
